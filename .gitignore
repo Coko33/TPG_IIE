@@ -1,0 +1,20 @@
+# Archivos temporales de KiCad
+*.bak
+*.tmp
+*.kicad_prl
+*.kicad_sch-bak
+*-save.kicad_pcb
+*-save.kicad_sch
+*.zip
+*.tar.gz
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Archivos de respaldo
+*.old
+*.backup
+
+# Carpetas de cache (si usas scripts)
+__pycache__/
