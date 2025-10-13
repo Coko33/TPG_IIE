@@ -2911,6 +2911,86 @@
 		(color 0 0 0 0)
 		(uuid "e94830d9-7aca-468a-8907-2f75474798e4")
 	)
+	(no_connect
+		(at 86.36 128.27)
+		(uuid "0942b862-ca5d-4a97-95d0-552a45e396b3")
+	)
+	(no_connect
+		(at 71.12 168.91)
+		(uuid "0b2d42c1-522d-4ec5-aff9-48985225ad7c")
+	)
+	(no_connect
+		(at 81.28 128.27)
+		(uuid "0d2f0076-a0ee-4019-8bea-bd82e7995bd1")
+	)
+	(no_connect
+		(at 83.82 181.61)
+		(uuid "320f043f-2bfd-4bcf-b9a4-fc9f2806ebf6")
+	)
+	(no_connect
+		(at 96.52 156.21)
+		(uuid "397d7e90-13fb-46bd-b9f5-5ee2f1d00d0d")
+	)
+	(no_connect
+		(at 96.52 161.29)
+		(uuid "3b761155-1e46-4fd2-8800-74b5d9cdf308")
+	)
+	(no_connect
+		(at 71.12 166.37)
+		(uuid "414b1f77-ca8c-4f7a-abc9-aa5b2bb5f264")
+	)
+	(no_connect
+		(at 96.52 163.83)
+		(uuid "5487991a-5a02-409b-94a5-a8fd92389881")
+	)
+	(no_connect
+		(at 71.12 171.45)
+		(uuid "6622a192-0f90-49f5-85ed-37e32d7e8e19")
+	)
+	(no_connect
+		(at 96.52 143.51)
+		(uuid "75bd6757-3090-4587-93d3-20cccbe286df")
+	)
+	(no_connect
+		(at 71.12 161.29)
+		(uuid "80ee4fdd-5378-4f10-95b8-e7ae6277e79b")
+	)
+	(no_connect
+		(at 71.12 138.43)
+		(uuid "8511c67d-30c8-4dd9-a773-e2b9ded0d45a")
+	)
+	(no_connect
+		(at 96.52 158.75)
+		(uuid "9015795e-1de1-47bf-ba2b-aedb6ff4d7fa")
+	)
+	(no_connect
+		(at 71.12 158.75)
+		(uuid "9395e092-bec2-46db-a152-071915f30647")
+	)
+	(no_connect
+		(at 71.12 140.97)
+		(uuid "af85b32d-10b4-41c5-8997-79635892c66c")
+	)
+	(no_connect
+		(at 71.12 163.83)
+		(uuid "b1c9bd7e-361d-4cb1-bcdb-a7e6dfb7b96a")
+	)
+	(no_connect
+		(at 96.52 138.43)
+		(uuid "d4fc35f5-c6c7-4f8f-aca2-8a4f625016b9")
+	)
+	(no_connect
+		(at 96.52 148.59)
+		(uuid "e4bd245f-a786-4956-95d3-776eb5618a3d")
+	)
+	(no_connect
+		(at 96.52 166.37)
+		(uuid "e881a13c-c3aa-4d88-bb87-da3c1e5a61eb")
+	)
+	(no_connect
+		(at 81.28 181.61)
+		(uuid "f5266ad2-080a-4d08-a02a-d185324bb765")
+	)
 	(wire
 		(pts
 			(xy 154.94 69.85) (xy 162.56 69.85)
@@ -5454,7 +5534,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "mis_Footsprints:PinHeader_2x02_P10.16mm_Vertical"
+		(property "Footprint" "Connector_PinHeader_2.00mm:PinHeader_1x02_P2.00mm_Vertical"
 			(at 68.58 100.33 0)
 			(effects
 				(font
@@ -7057,7 +7137,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "mis_Footsprints:PinHeader_2x02_P10.16mm_Vertical"
+		(property "Footprint" "Connector_PinHeader_2.00mm:PinHeader_1x02_P2.00mm_Vertical"
 			(at 41.91 92.71 0)
 			(effects
 				(font
